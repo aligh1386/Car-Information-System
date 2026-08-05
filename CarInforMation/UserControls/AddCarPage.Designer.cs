@@ -105,7 +105,7 @@
             txtAddress.Font = new Font("Segoe UI", 10F);
             txtAddress.Location = new Point(90, 163);
             txtAddress.Name = "txtAddress";
-            txtAddress.PlaceholderText = "بابل نواب";
+            txtAddress.PlaceholderText = "بابل ";
             txtAddress.RightToLeft = RightToLeft.Yes;
             txtAddress.Size = new Size(480, 23);
             txtAddress.TabIndex = 12;
@@ -187,7 +187,7 @@
             inputCodeMelli.Location = new Point(89, 112);
             inputCodeMelli.MaxLength = 10;
             inputCodeMelli.Name = "inputCodeMelli";
-            inputCodeMelli.PlaceholderText = "بابل نواب خ شمالی";
+            inputCodeMelli.PlaceholderText = "";
             inputCodeMelli.Size = new Size(150, 43);
             inputCodeMelli.TabIndex = 3;
             inputCodeMelli.Text = "0";
@@ -197,7 +197,7 @@
             inputPhoneNumber.Location = new Point(107, 63);
             inputPhoneNumber.MaxLength = 11;
             inputPhoneNumber.Name = "inputPhoneNumber";
-            inputPhoneNumber.PlaceholderText = "0911xxxxx95";
+            inputPhoneNumber.PlaceholderText = "";
             inputPhoneNumber.Size = new Size(171, 43);
             inputPhoneNumber.TabIndex = 2;
             inputPhoneNumber.Text = "0";
