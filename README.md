@@ -73,6 +73,4 @@ The application uses a local SQLite database with tables for `Customers`, `Cars`
 
 > **Note:** Parts of the database layer and printing/reporting logic in this project were developed with the help of AI assistance.
 
-## License
 
-This project currently has no license file. Add one (e.g., MIT) if you plan to distribute or open-source it.
