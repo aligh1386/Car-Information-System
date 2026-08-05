@@ -1,5 +1,5 @@
 <div align="right">
-  <a href="./README.fa.md"><b>فارسی 🇮🇷</b></a>
+  <a href="./Readme.fa.md"><b>فارسی 🇮🇷</b></a>
 </div>
 
 # Car-Information-System
